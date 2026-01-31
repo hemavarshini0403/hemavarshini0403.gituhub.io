@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hema Varshini S | AI & Data Science Portfolio</title>
+
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: radial-gradient(circle at top, #020617, #000000);
+      color: #e5e7eb;
+      line-height: 1.6;
+    }
+
+    /* ---------- NAVBAR ---------- */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(2,6,23,0.9);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      padding: 1rem;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #e5e7eb;
+      text-decoration: none;
+      font-size: 0.95rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover { color: #38bdf8; }
+
+    /* ---------- HERO ---------- */
+    header {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 6rem 2rem 2rem;
+    }
+
+    header h1 { font-size: clamp(2.2rem, 5vw, 3.2rem); }
+    header p { color: #38bdf8; margin-top: 0.6rem; font-size: 1.1rem; }
+
+    .btn {
+      margin-top: 1.5rem;
+      padding: 0.6rem 1.2rem;
+      background: #38bdf8;
+      color: #020617;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    /* ---------- SECTIONS ---------- */
+    section {
+      max-width: 1000px;
+      margin: auto;
+      padding: 4rem 1.5rem;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 2rem;
+      border-left: 5px solid #38bdf8;
+      padding-left: 0.7rem;
+    }
+
+    /* ---------- GRID / CARDS ---------- */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #020617;
+      padding: 1.4rem;
+      border-radius: 14px;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover { transform: translateY(-6px); }
+
+    .card a {
+      display: inline-block;
+      margin-top: 0.8rem;
+      margin-right: 0.5rem;
+      font-size: 0.85rem;
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    /* ---------- TIMELINE ---------- */
+    .timeline {
+      position: relative;
+      margin-top: 2rem;
+      padding-left: 2rem;
+      border-left: 3px solid #38bdf8;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 2.5rem;
+      opacity: 0;
+      transform: translateY(30px);
+    }
+
+    .timeline-item.show { animation: fadeUp 0.8s ease forwards; }
+
+    .dot {
+      position: absolute;
+      left: -11px;
+      top: 6px;
+      width: 14px;
+      height: 14px;
+      background: #38bdf8;
+      border-radius: 50%;
+      box-shadow: 0 0 12px #38bdf8;
+    }
+
+    .content {
+      background: #020617;
+      padding: 1rem 1.2rem;
+      border-radius: 10px;
+    }
+
+    @keyframes fadeUp { to { opacity: 1; transform: translateY(0); } }
+
+    footer { text-align: center; padding: 2rem; color: #64748b; }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#timeline">Journey</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home">
+    <h1>Hema Varshini S</h1>
+    <p>Artificial Intelligence & Data Science</p>
+    <a class="btn" href="Hema_Varshini_Resume.pdf" download>Download Resume</a>
+  </header>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="grid">
+      <div class="card">Python</div>
+      <div class="card">Machine Learning</div>
+      <div class="card">TensorFlow & PyTorch</div>
+      <div class="card">Data Analytics</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <strong>Dyslexia Support App</strong>
+        <p>Accessibility app with TTS & STT.</p>
+        <a href="https://github.com/hemavarshini0403" target="_blank">GitHub</a>
+        <a href="#">Demo</a>
+      </div>
+      <div class="card">
+        <strong>Patient Readmission Prediction</strong>
+        <p>ML model for hospital risk assessment.</p>
+        <a href="https://github.com/hemavarshini0403" target="_blank">GitHub</a>
+        <a href="#">Demo</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <h2>Education & Internships</h2>
+    <div class="timeline">
+      <div class="timeline-item"><span class="dot"></span><div class="content"><h3>B.Tech – AI & DS</h3><p>RVS College</p><small>CGPA 8.47</small></div></div>
+      <div class="timeline-item"><span class="dot"></span><div class="content"><h3>Data Science Intern</h3><p>Techvolt</p></div></div>
+      <div class="timeline-item"><span class="dot"></span><div class="content"><h3>Data Science Intern</h3><p>Carpediem</p></div></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: hemavarshiniselvam0403@gmail.com<br />GitHub: github.com/hemavarshini0403</p>
+  </section>
+
+  <footer>© 2026 Hema Varshini S</footer>
+
+  <script>
+    const items = document.querySelectorAll('.timeline-item');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => entry.isIntersecting && entry.target.classList.add('show'));
+    }, { threshold: 0.2 });
+    items.forEach(i => observer.observe(i));
+  </script>
+
+</body>
+</html>
